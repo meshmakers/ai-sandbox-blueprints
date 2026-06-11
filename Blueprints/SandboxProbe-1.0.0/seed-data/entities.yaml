@@ -1,0 +1,11 @@
+$schema: https://schemas.meshmakers.cloud/runtime-model.schema.json
+entities:
+  # Well-known probe asset — id picked from the 6700... namespace reserved for
+  # ai-sandbox fixtures, one slot past Sandbox-1.0.0's ...0010 so the two
+  # blueprints never share an rtId on a tenant that has both applied.
+  - rtId: 670000000000000000000011
+    ckTypeId: System/SampleAsset
+    rtWellKnownName: SandboxProbeSampleAsset
+    attributes:
+      - id: System/Name
+        value: Sandbox Probe

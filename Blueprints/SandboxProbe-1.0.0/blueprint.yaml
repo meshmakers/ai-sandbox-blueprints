@@ -1,0 +1,10 @@
+$schema: https://schemas.meshmakers.cloud/blueprint-meta.schema.json
+blueprintId: SandboxProbe-1.0.0
+description: |
+  Second reference seed for AI agent blueprint-authoring tests. Adds one
+  well-known ProbeAsset via the System CK model so an apply run has a distinct,
+  non-colliding baseline alongside Sandbox-1.0.0. Not intended for production
+  tenants.
+ckModelDependencies:
+  - System-[1.0,2.0)
+seedDataPath: seed-data/entities.yaml
