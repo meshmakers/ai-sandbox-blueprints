@@ -1,0 +1,10 @@
+$schema: https://schemas.meshmakers.cloud/runtime-model.schema.json
+entities:
+  # Well-known sample asset — id picked from the 6700... namespace reserved
+  # for ai-sandbox fixtures so it never collides with real seed rows.
+  - rtId: 670000000000000000000010
+    ckTypeId: System/SampleAsset
+    rtWellKnownName: SandboxSampleAsset
+    attributes:
+      - id: System/Name
+        value: Sandbox Sample
