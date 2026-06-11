@@ -1,0 +1,9 @@
+$schema: https://schemas.meshmakers.cloud/blueprint-meta.schema.json
+blueprintId: SampleEnergy-1.0.0
+description: |
+  Reference seed for AI agent blueprint-authoring tests. Adds one well-known
+  Pool entity via the System CK model so the engine has a non-empty baseline
+  to apply. Not intended for production tenants.
+ckModelDependencies:
+  - System-[1.0,2.0)
+seedDataPath: seed-data/entities.yaml
