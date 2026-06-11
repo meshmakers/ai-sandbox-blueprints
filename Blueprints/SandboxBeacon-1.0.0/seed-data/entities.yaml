@@ -1,0 +1,16 @@
+$schema: https://schemas.meshmakers.cloud/runtime-model.schema.json
+entities:
+  # Well-known sample sequence — id picked from the 6700... namespace reserved
+  # for ai-sandbox fixtures so it never collides with real seed rows. Sandbox
+  # already uses ...010; this one takes ...011.
+  - rtId: 670000000000000000000011
+    ckTypeId: System/AutoIncrement
+    rtWellKnownName: SandboxBeaconSequence
+    attributes:
+      # AutoIncrement requires end + currentValue (both Int); format is optional.
+      - id: System/end
+        value: 999999
+      - id: System/currentValue
+        value: 0
+      - id: System/format
+        value: BEACON-{0:D6}

@@ -1,0 +1,9 @@
+$schema: https://schemas.meshmakers.cloud/blueprint-meta.schema.json
+blueprintId: SandboxBeacon-1.0.0
+description: |
+  Reference seed for AI agent blueprint-authoring tests. Adds one well-known
+  AutoIncrement sequence (a real, user-visible System type) so the engine has
+  a non-empty, harmless baseline to apply. Not intended for production tenants.
+ckModelDependencies:
+  - System-[2.0,3.0)
+seedDataPath: seed-data/entities.yaml
